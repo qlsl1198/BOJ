@@ -45,3 +45,7 @@ temp*.java
 .venv/
 __pycache__/
 *.pyc
+
+# C compiled output
+*.out
+boj_2742
