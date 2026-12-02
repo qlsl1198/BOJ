@@ -49,3 +49,6 @@ __pycache__/
 # C compiled output
 *.out
 boj_2742
+
+# 미완성 BOJ (백준 AC 전까지 로컬만 보관 — 푸시하지 않음)
+boj_24060.java
